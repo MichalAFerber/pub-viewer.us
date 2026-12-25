@@ -30,7 +30,7 @@ or fonts in a browser. So this viewer is **honest about being best-effort**:
 
 ## Features
 
-- 🪶 **One file, no build, no dependencies** — works offline, even from `file://`.
+- 🪶 **No build, no dependencies** — works offline, even from `file://`.
 - ☰ **Family menu** · 🫥 **auto-hiding header** · 🎨 **pick any background color**.
 - 🔒 **Local only** — your files never leave your device.
 - 📊 **Privacy-friendly analytics** — self-hosted, cookieless [Plausible](https://plausible.io/).
@@ -42,8 +42,9 @@ Compound-File documents, but those have dedicated viewers elsewhere in the famil
 
 ## Quick start
 
-**Just open it.** Download [`index.html`](index.html), double-click it — no
-server, no build, no internet needed.
+**Just open it.** Download this repository (**Code → Download ZIP**), unzip it, and
+double-click `index.html` — no server, no build, no internet needed. Keep `pub-core.js`
+and `app.js` beside `index.html`; the page needs all three. Or serve the folder:
 
 ```sh
 python3 -m http.server 8080   # then open http://localhost:8080
@@ -58,7 +59,8 @@ domain **pub-viewer.us** under the project's Custom domains tab.
 
 ## How it works
 
-Everything is in [`index.html`](index.html) — **no third-party libraries.** A
+The page is in [`index.html`](index.html), the app logic is in [`app.js`](app.js), and the
+file parser is in [`pub-core.js`](pub-core.js) — **no third-party libraries.** A
 small reader (written for this project) detects the OLE/Compound-File container,
 locates the `SummaryInformation` property set by its format GUID and parses the
 property values, and scans the document's streams for readable UTF-16 / ASCII
