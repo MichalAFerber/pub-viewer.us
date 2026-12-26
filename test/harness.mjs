@@ -195,7 +195,7 @@ check("head links (manifest + favicon.ico)", idx.includes('rel="manifest"') && i
 // violations always fail. They are matched first, because Chromium prints the
 // whole policy in the message, and the policy names the Plausible host.
 const CSP = /Content Security Policy/i;
-const ALLOW = [/plausible/i, /thompsonblack/i, /net::ERR/i, /Failed to load resource/i];
+const ALLOW = [/plausible/i, /net::ERR/i, /Failed to load resource/i];
 const real = errs.filter((e) => CSP.test(e) || !ALLOW.some((re) => re.test(e)));
 check("no unexpected console/CSP errors", real.length === 0, real[0]);
 
