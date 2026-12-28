@@ -69,7 +69,9 @@ text. The viewer's CSP stays strict (`default-src 'none'`, no external assets).
 ## Credits
 
 No bundled libraries — the OLE / property-set reader is original to this project.
-The icon is by the author. Analytics by [Plausible](https://plausible.io/).
+The icon is from [vscode-icons](https://github.com/vscode-icons/vscode-icons).
+It shows the Microsoft Publisher logo, a trademark of Microsoft. Analytics by
+[Plausible](https://plausible.io/).
 Headings are set in [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)
 (© 2020 The JetBrains Mono Project Authors, [SIL OFL-1.1](fonts/OFL.txt)).
 
